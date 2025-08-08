@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Ticket Booking - Login</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Navigation Bar */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+        color: white;
+    }
+
+    nav img {
+        height: 45px;
+        margin-right: 15px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        flex: 1;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #f4f4f4;
+        font-weight: bold;
+        padding: 8px 12px;
+        transition: background 0.3s, color 0.3s;
+    }
+
+    nav ul li a:hover {
+        background: #ff4444;
+        border-radius: 5px;
+        color: white;
+    }
+
+    /* Full Page Background Image */
+    .bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        filter: brightness(0.5);
+    }
+
+    /* Landing Content */
+    .landing {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 70px;
+    }
+
+    /* Login Form */
+    .login-box {
+        background: url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4') no-repeat center center;
+        background-size: cover;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+        width: 320px;
+        text-align: center;
+        color: white;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .login-box::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        border-radius: 15px;
+        z-index: 0;
+    }
+
+    .login-box * {
+        position: relative;
+        z-index: 1;
+    }
+
+    .login-box h2 {
+        margin-bottom: 20px;
+        color: #ffcc00;
+        font-size: 26px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: none;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        font-size: 14px;
+        transition: all 0.3s;
+    }
+
+    .login-box input::placeholder {
+        color: #ccc;
+    }
+
+    .login-box input:focus {
+        background: rgba(255, 255, 255, 0.2);
+        outline: none;
+        box-shadow: 0 0 8px #ffcc00;
+    }
+
+    .login-box label {
+        font-size: 14px;
+        color: #ccc;
+    }
+
+    .login-box button {
+        background: #ff4444;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s;
+        font-weight: bold;
+        color: white;
+        margin-top: 10px;
+    }
+
+    .login-box button:hover {
+        background: #cc0000;
+    }
+
+    .login-box .options {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .login-box .options a {
+        text-decoration: none;
+        color: #ffcc00;
+    }
+
+    .login-box .options a:hover {
+        text-decoration: underline;
+    }
+
+    /* Smooth Scroll */
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+</head>
+<body>
+
+<!-- Background Image -->
+<img src="https://png.pngtree.com/thumb_back/fh260/back_our/20190621/ourmid/pngtree-men-s-luxury-watch-black-banner-image_182858.jpg" alt="Movie Theater" class="bg">
+
+<!-- Navigation Bar -->
+<nav>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUG9q70pwvB-KsWJz4VB5PCDcDYH9Ifpi55picyOTB0OUDNbJfAWtwnFFPwubJwcU5kMA&usqp=CAU" alt="Logo">
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#now-showing">Now Showing</a></li>
+        <li><a href="#upcoming">Upcoming</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Landing Section -->
+<section id="home" class="landing">
+    <div class="login-box">
+        <h2>Movie Booking Login</h2>
+        <input type="text" placeholder="Enter Email or Username">
+        <input type="password" placeholder="Enter Password">
+        <div class="options">
+            <label><input type="checkbox"> Remember Me</label>
+            <a href="#">Forgot Password?</a>
+        </div>
+        <button type="submit">Login</button>
+    </div>
+</section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - Movie Ticket Booking</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #111;
+        color: white;
+    }
+    header {
+        background: #222;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .movies {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+    .movie-card {
+        background: #1e1e1e;
+        margin: 10px;
+        border-radius: 10px;
+        overflow: hidden;
+        width: 250px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        transition: transform 0.3s;
+    }
+    .movie-card:hover {
+        transform: scale(1.05);
+    }
+    .movie-card img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+    }
+    .movie-card h3 {
+        margin: 10px;
+        font-size: 18px;
+        color: #ffcc00;
+    }
+    .movie-card p {
+        margin: 0 10px 15px;
+        font-size: 14px;
+        color: #ccc;
+    }
+</style>
+</head>
+<body>
+
+</body>
+</html>
